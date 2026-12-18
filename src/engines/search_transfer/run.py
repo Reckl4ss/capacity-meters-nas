@@ -476,7 +476,9 @@ def command_aggregate(pairs: list[Pair], output: Path) -> None:
             for k in KS:
                 row = by_key[(protocol, pair.pair_id, k, "source_best")]
                 cells.append(f"{float(row['point_delta']):+.3f} [{float(row['ci95_low']):+.3f},{float(row['ci95_high']):+.3f}]")
-            tex.append(f"{protocol.replace('_', r'\\_')} & {pair.pair_id.replace('_', r'\\_')} & " + " & ".join(cells) + " \\\\")
+            proto_tex = protocol.replace("_", r"\_")
+            pair_tex = pair.pair_id.replace("_", r"\_")
+            tex.append(f"{proto_tex} & {pair_tex} & " + " & ".join(cells) + " \\\\")
     tex.extend([r"\\end{tabular}", "",
                 r"% Round-1-compatible intervals resample target positions before CALIB/EVAL splitting; identities may overlap.",
                 r"% Identity-disjoint sensitivity intervals partition identities, then resample within each side.",

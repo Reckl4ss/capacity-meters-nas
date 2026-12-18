@@ -6,7 +6,7 @@ from pathlib import Path
 import tarfile
 import urllib.request
 
-URL='https://github.com/Reckl4ss/wacv2027-round2-2271/releases/download/e4-traces-v1/e4-traces-v1.tar'
+URL='https://github.com/Reckl4ss/capacity-meters-nas/releases/download/e4-traces-v1/e4-traces-v1.tar'
 SHA256='8325148fe975c9eaf24fa6fca912c8ef5a2a8df96e9d3e7176742e2417ce344a'
 SIZE=1744138240
 ROOT=Path(__file__).resolve().parents[1]

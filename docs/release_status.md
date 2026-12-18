@@ -25,6 +25,6 @@ verified during local validation. The payload is excluded from the compact ZIP.
 The preserved measurements and numerical reference files are unchanged from
 the reviewed package. GPU network scoring and the upstream external-benchmark
 rejoin were not repeated locally; their validation scope and unresolved data
-limitations remain documented. No project-wide software license has been
-selected; see `docs/licensing.md` for the distinction between public access and
-reuse permissions.
+limitations remain documented. Original repository code and derived
+portability-map artifacts are released under the MIT License; see `LICENSE`
+and `docs/licensing.md` for third-party license boundaries.

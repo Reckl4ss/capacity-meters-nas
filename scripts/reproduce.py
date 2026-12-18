@@ -62,7 +62,7 @@ def execute(task, runs):
         cmd = [sys.executable, str(ENGINE/'external_coverage/verify.py'), '--output', str(REFERENCE/'external_coverage'), '--report', str(output/'report.json')]
     elif task == 'recent-verify':
         ref = REFERENCE/'recent_proxies'
-        cmd = [sys.executable, str(ENGINE/'recent_proxies/verify.py'), '--round1-results', str(INPUTS),
+        cmd = [sys.executable, str(ENGINE/'recent_proxies/verify.py'), '--frozen-results', str(INPUTS),
                '--raw', str(ref/'raw_scores.jsonl.gz'), '--architecture-scores', str(ref/'architecture_scores.jsonl.gz'),
                '--correlations', str(ref/'correlations.csv'), '--results', str(ref/'results.json'), '--output', str(output/'report.json')]
     elif task == 'capacity':

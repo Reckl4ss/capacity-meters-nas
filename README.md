@@ -80,3 +80,24 @@ checked separately. See [reproduction scope](docs/reproduction.md).
 The detailed numerical records, including unfavorable baselines, are retained.
 The [validation report](docs/validation.md) distinguishes fresh reruns from
 checks of saved outputs and from work that remains unverified in this package.
+
+## Citation
+
+If you find this diagnostic study or the cross-space portability map useful,
+please cite:
+
+```bibtex
+@inproceedings{liu2027capacity,
+  title     = {Capacity Meters That Change Sign: Diagnosing Zero-Cost NAS Proxy Transport Across Search Spaces},
+  author    = {Liu, Zhenyu and Gao, Zheng and Li, Xiaoyu and Jiang, Zhiyuan and Song, Yang and Jiang, Jiaojiao},
+  booktitle = {Proceedings of the IEEE/CVF Winter Conference on Applications of Computer Vision (WACV)},
+  year      = {2027}
+}
+```
+
+## License
+
+Original analysis code, documentation, and derived portability-map tables are
+released under the [MIT License](LICENSE). Third-party benchmark metadata,
+conference style files, and bundled fonts remain under their respective
+licenses (see [`docs/licensing.md`](docs/licensing.md)).
